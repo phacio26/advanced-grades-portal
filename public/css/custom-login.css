@@ -1,0 +1,56 @@
+/*
+ * Custom Login Page Styles
+ * Designed to create the "Header + Login Box" layout.
+ */
+
+/* 1. Set a simple, clean background for the entire page */
+body.login-page {
+    background-color: #f4f6f9; /* A standard light grey background */
+}
+
+/* 2. Style the main header logo at the very top of the page */
+.login-logo {
+    font-size: 2.1rem;      /* Make the "MUST Portal" text larger */
+    font-weight: 300;
+    margin-bottom: 0.9rem;
+    text-align: center;
+}
+
+.login-logo a {
+    color: #495057;         /* Dark grey text color for good contrast */
+    display: flex;          /* Use flexbox to align the logo and text */
+    align-items: center;
+    justify-content: center;
+}
+
+.login-logo img {
+    margin-right: 15px;     /* Add some space between the logo and the text */
+}
+
+
+/* 3. Style the login box itself (the card) */
+/* We use the default AdminLTE class .login-card-body */
+.login-card-body {
+    background-color: #fff;
+    border-top: 3px solid #007bff; /* The blue top border from the target image */
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+    padding: 2rem;
+}
+
+/* 4. Style the bright blue "Sign In" button */
+.btn-primary {
+    background-color: #007bff !important; /* Use !important to override default styles */
+    border-color: #007bff !important;
+    font-weight: bold;
+}
+
+/* 5. Style the "I forgot my password" link */
+.auth-footer a {
+    color: #007bff;
+    font-weight: 500;
+}
+
+/* 6. (Optional) Remove the Remember Me checkbox if you don't need it */
+.icheck-primary {
+    display: none;
+}
